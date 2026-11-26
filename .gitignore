@@ -5,3 +5,5 @@ coverage/
 
 # pi runtime state
 .pi/
+.tmp/
+.llm-wiki/outputs/
